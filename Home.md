@@ -6,7 +6,7 @@ This page explains how to build DroidFish using eclipse in linux and windows.
 
 ## Preparations
 
-To build DroidFish, you need a working eclipse installation with git support.
+To build DroidFish, you need a working eclipse installation with git support. To make eclipse correctly handle UTF-8 encoded source files, go to Window > Preferences > General > Workspace and change "Text file encoding" to UTF-8.
 
 ## Building DroidFish
 
